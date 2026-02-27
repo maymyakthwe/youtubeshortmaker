@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../my_ess/my_react/may_Portfolio"
+		},
+		{
+			"path": "../../my_react/rework_portfolio"
+		},
+		{
+			"path": "../../my_react/new_portfolio"
+		},
+		{
+			"path": "../../30DaysJS"
+		},
+		{
+			"path": "../../python"
+		},
+		{
+			"path": "../../prototype"
+		},
+		{
+			"path": "../../foodDelivery"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "30DaysJS"
+	}
+}
